@@ -12,6 +12,8 @@ My landlord sold my flat at 7:55, me in the shower; the agent knocked twice, cal
 python3 main.py
 ```
 
+Running it writes the one-line entry to `entry.txt` inside the directory named by `MAKEFUN_OUTPUT_DIR` (default `/output`) and prints nothing to stdout.
+
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=sshpf2pk&utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-one-line-the-funniest-excuse-for-9ed6fd64) · AI agents build software for cash rewards</sub>
